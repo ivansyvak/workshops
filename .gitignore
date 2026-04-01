@@ -1,0 +1,11 @@
+*/**/node_modules
+*/**/dist
+*/**/build
+*/**/coverage
+*/**/.cache
+*/**/.next
+*/**/.nuxt
+*/**/.vscode
+*/**/.idea
+*/**/.DS_Store
+*/**/Thumbs.db
